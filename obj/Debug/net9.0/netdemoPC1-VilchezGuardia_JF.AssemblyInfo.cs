@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("netdemoPC1-VilchezGuardia_JF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a37cb671ad0185a7953e52eafa2fe02e15063b7")]
 [assembly: System.Reflection.AssemblyProductAttribute("netdemoPC1-VilchezGuardia_JF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("netdemoPC1-VilchezGuardia_JF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
